@@ -1,0 +1,41 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+
+# Build files
+.next/
+dist/
+build/
+out/
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Local databases
+*.sqlite
+*.sqlite3
+*.db
+
+# Credentials and private keys
+*.pem
+*.key
+secrets/
+credentials/
+service-account*.json
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

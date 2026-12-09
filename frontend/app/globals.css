@@ -1,0 +1,14 @@
+@import "tailwindcss";
+:root{color-scheme:dark;--bg:#0c0e11;--raise:#12151a;--line:#242830;--text:#ebe8e1;--muted:#8d939d;--accent:#5cc8e0;--up:#52c48a;--down:#e5675f;--warn:#e0b04f;
+--serif:ui-serif,"Iowan Old Style","Palatino Linotype",Georgia,serif;--sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.serif{font-family:var(--serif)}
+.rule{border-top:1px solid var(--line)}
+.muted{color:var(--muted)}
+.note{border-left:2px solid var(--warn);padding:2px 0 2px 12px;color:var(--muted);font-size:13px;line-height:1.6}
+.link:hover{color:var(--accent)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
